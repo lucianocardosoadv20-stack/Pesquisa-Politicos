@@ -1,0 +1,6 @@
+{
+  "name": "Fiscaliza Brasil",
+  "description": "Consulte de forma simples, rápida e visual para onde foram destinadas as verbas públicas enviadas por parlamentares.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
